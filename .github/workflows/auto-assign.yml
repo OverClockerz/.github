@@ -15,5 +15,5 @@ jobs:
       uses: pozil/auto-assign-issue@v1
       with:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
-          assignees: Raziel206
+          assignees: Raziel206,Myst-Blazeio
           numOfAssignee: 1
